@@ -20,8 +20,8 @@ android {
         applicationId = "ru.m7.audiofix"
         minSdk = 30
         targetSdk = 30
-        versionCode = 7
-        versionName = "2.2"
+        versionCode = 8
+        versionName = "1.0.0"
     }
 
     signingConfigs {
